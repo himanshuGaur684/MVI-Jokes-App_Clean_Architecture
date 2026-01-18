@@ -41,7 +41,7 @@ android {
     }
 }
 
- // https://official-joke-api.appspot.com/random_joke
+// https://official-joke-api.appspot.com/random_joke
 
 dependencies {
 
@@ -62,6 +62,7 @@ dependencies {
     debugImplementation(libs.androidx.ui.test.manifest)
 
     implementation(libs.dagger.hilt)
+    implementation(libs.hilt.compose.navigation)
     ksp(libs.dagger.ksp)
 
     implementation(libs.retrofit)

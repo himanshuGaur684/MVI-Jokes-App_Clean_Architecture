@@ -1,4 +1,4 @@
-package dev.himanshu.jokes.ui.theme
+package dev.himanshu.jokes.presentation.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
